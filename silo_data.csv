@@ -1,0 +1,8 @@
+Date,Temperature,Humidity,Sensor_Prob(%),Historical_Prob(%),Final_Prob(%),Stock_Recommendation
+08-02-2026,31,82,35.0,55.0,41.0,Maintain stock normally.
+09-02-2026,25,70,22.0,35.0,25.9,Maintain stock normally.
+10-02-2026,31,74,28.27,35.0,30.29,Maintain stock normally.
+11-02-2026,28,70,88.5,45.0,75.45,Clear perishable stock today!
+12-02-2026,27,71,18.83,45.0,26.68,Maintain stock normally.
+13-02-2026,31,89,60.0,45.0,55.5,Maintain stock normally.
+14-02-2026,30,83,27.0,50.0,33.9,Maintain stock normally.
